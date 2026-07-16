@@ -75,22 +75,25 @@ This project is a full-stack Task Manager application built using ASP.NET Core W
 ```text
 FullStackCrudDemo
 │
-├── TaskApi
-│   ├── Controllers
-│   ├── Data
-│   ├── Models
-│   ├── Migrations
-│   └── Program.cs
+├── backend
+│   └── TaskApi
+│       ├── Controllers
+│       ├── Data
+│       ├── Models
+│       ├── Migrations
+│       ├── Program.cs
+│       └── .gitignore
 │
-├── TaskUI
-│   ├── src
-│   │   ├── components
-│   │   ├── services
-│   │   └── App.jsx
-│   └── package.json
+├── frontend
+│   └── TaskUI
+│       ├── src
+│       │   ├── components
+│       │   ├── services
+│       │   └── App.jsx
+│       ├── package.json
+│       └── .gitignore
 │
-├── .gitignore
-└── README.md
+└── Readme.md
 ```
 
 ---
@@ -112,7 +115,7 @@ FullStackCrudDemo
 Navigate to the API project:
 
 ```bash
-cd TaskApi
+cd backend/TaskApi
 ```
 
 Restore packages:
@@ -140,7 +143,7 @@ https://localhost:7028/swagger
 Navigate to the frontend project:
 
 ```bash
-cd TaskUI
+cd frontend/TaskUI
 ```
 
 Install dependencies:

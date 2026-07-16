@@ -1,17 +1,5 @@
-# .NET
-**/bin/
-**/obj/
-
-# React/Vite
-**/node_modules/
-**/dist/
-
 # Visual Studio
 .vs/
 
 # VS Code
 .vscode/
-
-# SQLite
-*.db-shm
-*.db-wal

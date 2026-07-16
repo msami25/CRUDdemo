@@ -1,0 +1,7 @@
+# Build output
+bin/
+obj/
+
+# SQLite transient files
+*.db-shm
+*.db-wal
